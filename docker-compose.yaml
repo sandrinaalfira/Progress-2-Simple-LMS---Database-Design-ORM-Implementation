@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # Service Database PostgreSQL
+  db:
+    image: postgres:15-alpine
+    restart: always
+    environment:
+      POSTGRES_DB: lms_db
+      POSTGRES_USER: lms_user
+      POSTGRES_PASSWORD: lms_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  # Service Aplikasi Django
+  web:
+    build: .
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - ./code:/code
+    ports:
+      - "8000:8000"
+    # Bagian 'environment' untuk web telah dihapus karena sudah di-hardcode
+    depends_on:
+      - db
+
+volumes:
+  postgres_data:

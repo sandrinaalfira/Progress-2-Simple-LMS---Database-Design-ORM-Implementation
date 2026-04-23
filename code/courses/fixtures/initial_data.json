@@ -1,0 +1,24 @@
+[
+  {
+    "model": "courses.category",
+    "pk": 1,
+    "fields": { "name": "Mobile Development", "parent": null }
+  },
+  {
+    "model": "courses.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$P5QjtoS36RpRU61l219fFD$X51iqL0J08x5kp1vARsl8Rbs99+7NTYtaw4h0otVag8=",
+      "last_login": "2026-04-20T11:25:42.479Z",
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "",
+      "last_name": "",
+      "email": "admin@gmail.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-04-13T13:22:03.663Z",
+      "role": "student"
+    }
+  }
+]
